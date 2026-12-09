@@ -1,6 +1,8 @@
 # dependabot-tamer
 
-**Ten dependency updates should be one pull request, not ten.** dependabot-tamer scans your repo and writes a `dependabot.yml` that keeps you up to date without flooding the team.
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor%20on%20GitHub-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JankoD84)
+
+**Ten dependency updates should be one pull request, not ten.** dependabot-tamer is a CLI that scans your repo's manifests across every ecosystem and directory and writes (or audits) a `dependabot.yml` that groups updates sanely instead of flooding the team with one PR per package.
 
 ```bash
 python3 dependabot_tamer.py .                       # print the config
@@ -30,3 +32,22 @@ Detects npm, pip, uv, Docker, GitHub Actions, Go, Cargo, Composer, Bundler, Mave
 Built by **Ján Ďuriš**, QA Automation Engineer (Playwright, Python, CI/CD). Part of a small set of open tools for release quality: [release-ready](https://github.com/JankoD84/release-ready) · [gates-doctor](https://github.com/JankoD84/gates-doctor) · [flaky-playwright-lab](https://github.com/JankoD84/flaky-playwright-lab) · [oncall-rota](https://github.com/JankoD84/oncall-rota) · [expiry-radar](https://github.com/JankoD84/expiry-radar) · [dependabot-tamer](https://github.com/JankoD84/dependabot-tamer)
 
 Flaky tests, slow CI or releases nobody trusts? Find me on [Upwork](https://www.upwork.com/freelancers/~0198692795e824559b) or [LinkedIn](https://www.linkedin.com/in/jduris).
+
+## Support this project
+
+If this project saves you time or helps improve your engineering workflows, consider supporting its continued development.
+
+Your sponsorship helps fund:
+
+- Open-source project maintenance and improvements.
+- Documentation, testing, and reliability.
+- Development infrastructure and equipment.
+- New features and independent technical research.
+
+Both monthly and one-time sponsorships are available.
+
+[Become a GitHub Sponsor](https://github.com/sponsors/JankoD84) · [Learn more about my sponsorship campaign](https://janduris.vercel.app/sponsors)
+
+Financial sponsorship is entirely optional. Bug reports, feedback, contributions, and sharing the project are also valuable ways to support this work.
+
+Thank you for supporting independent open-source development.
